@@ -1,0 +1,19 @@
+# Large data folders (if they ever end up here)
+FIXER_FINAL/
+Pixel_Staging/
+Pixel_Staging_Overflow/
+takeout_complete/
+
+# Local logs
+migration_log.txt
+migration_skipped_large_files.txt
+*.log
+
+# Workspace/IDE
+.vs/
+.vscode/
+
+# Windows
+$RECYCLE.BIN/
+System Volume Information/
+Thumbs.db
